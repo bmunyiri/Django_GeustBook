@@ -33,6 +33,9 @@ Django_Projects/
     ├── manage.py           # Django management script
     └── requirements.txt    # Python dependencies
 ```
+![Guestbook Homepage](screenshots/Django_GeustBook_Projec.png)
+
+![Guestbook Homepage](screenshots/Django_GeustBook_Project_Entries.png)
 ...
 ## ✨ Features
 - **Create Entries:** Visitors can sign the guestbook with their name and a message.
