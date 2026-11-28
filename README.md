@@ -32,6 +32,7 @@ Django_Projects/
     ├── db.sqlite3          # SQLite Database
     ├── manage.py           # Django management script
     └── requirements.txt    # Python dependencies
+```
 ...
 ## ✨ Features
 - **Create Entries:** Visitors can sign the guestbook with their name and a message.
