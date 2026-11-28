@@ -17,6 +17,9 @@ A modern, lightweight web application built with Django that allows visitors to 
 - [License](#-license)
 
 ---
+### Project Structure
+
+```text
 Django_Projects/
 │
 ├── venvs/                  # Centralized folder for all virtual environments
